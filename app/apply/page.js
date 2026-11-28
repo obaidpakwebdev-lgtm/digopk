@@ -1,6 +1,50 @@
 import '../globals.css'
 import '../apply.css'
 
+export const metadata = {
+    title: 'Start a Project | Hire Web Developer in Karachi – DigoPK',
+    description: 'Start your project with DigoPK. Get professional web development, WordPress, e-commerce, SEO, UI/UX design and digital marketing services in Karachi, Pakistan.',
+    keywords: [
+        'hire web developer karachi',
+        'start a web development project',
+        'web development services pakistan',
+        'custom website development',
+        'wordpress developer karachi',
+        'ecommerce development pakistan',
+        'seo services karachi',
+        'digital agency pakistan',
+        'DigoPK'
+    ],
+    alternates: {
+        canonical: 'https://digopk.vercel.app/apply',
+    },
+    openGraph: {
+        title: 'Start Your Project Today | DigoPK',
+        description: 'Have a project in mind? Contact DigoPK for professional web development, e-commerce, SEO and digital services in Pakistan.',
+        url: 'https://digopk.vercel.app/apply',
+        siteName: 'DigoPK',
+        type: 'website',
+        images: [
+            {
+                url: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop',
+                width: 1200,
+                height: 630,
+                alt: 'Start a Project with DigoPK'
+            }
+        ]
+    },
+    twitter: {
+        card: 'summary_large_image',
+        title: 'Start Your Project Today | DigoPK',
+        description: 'Get a custom quote for your website or digital project from DigoPK.',
+        images: ['https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop']
+    },
+    robots: {
+        index: true,
+        follow: true
+    }
+}
+
 export default function Apply() {
     return (
         <>
